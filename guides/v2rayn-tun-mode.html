@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="oqUmGDdL_rLg-AEObSL7Ot-Wztc7XuesBlavHZYY_78" />
+  <title>آموزش فعال‌سازی حالت TUN در v2rayN ویندوز برای بازی و برنامه‌ها | لوکانت</title>
+  <meta name="description" content="راهنمای قدم‌به‌گام فعال کردن حالت TUN Mode در v2rayN ویندوز ۱۰ و ۱۱، رفع خطای Start TUN Failed، تنظیم هسته sing-box و قانون Bypass ایران برای گیمرها." />
+  <meta name="keywords" content="حالت tun در v2rayn, آموزش v2rayn ویندوز, رفع خطای start tun failed, فرق system proxy و tun, عبور ترافیک بازی از v2rayn" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://lookanet.app/guides/v2rayn-tun-mode" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="آموزش فعال‌سازی حالت TUN در v2rayN ویندوز برای بازی و برنامه‌ها | لوکانت" />
+  <meta property="og:description" content="راهنمای قدم‌به‌گام فعال کردن حالت TUN Mode در v2rayN ویندوز ۱۰ و ۱۱، رفع خطای Start TUN Failed، تنظیم هسته sing-box و قانون Bypass ایران برای گیمرها." />
+  <meta property="og:url" content="https://lookanet.app/guides/v2rayn-tun-mode" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --accent-bg: #eff6ff;
+  --warn-bg: #fffbeb;
+  --warn-border: #fde68a;
+  --warn-text: #92400e;
+  --ok-bg: #ecfdf5;
+  --ok-border: #a7f3d0;
+  --ok-text: #065f46;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.9;
+  direction: rtl;
+}
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 50;
+}
+.nav-wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 0; gap: 14px; flex-wrap: wrap;
+}
+.brand {
+  font-size: 1.2rem; font-weight: 800; color: var(--text);
+  display: flex; align-items: center; gap: 8px;
+}
+.brand span { color: var(--primary); }
+nav { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+nav a {
+  color: var(--muted); font-size: 0.88rem; font-weight: 500;
+  padding: 6px 10px; border-radius: 8px; transition: .15s;
+}
+nav a:hover, nav a.active {
+  background: var(--accent-bg); color: var(--primary); text-decoration: none;
+}
+.breadcrumb {
+  font-size: 0.85rem; color: var(--muted); margin: 16px 0 -8px;
+  display: flex; gap: 6px; flex-wrap: wrap; align-items: center;
+}
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  background: var(--primary); color: #fff !important; font-weight: 700;
+  padding: 11px 22px; border-radius: 10px; border: none; cursor: pointer;
+  transition: .15s; font-size: 0.95rem; text-decoration: none !important;
+}
+.btn:hover { background: var(--primary-dark); transform: translateY(-1px); }
+.btn-outline {
+  background: var(--surface); color: var(--text) !important;
+  border: 1px solid var(--border);
+}
+.btn-outline:hover { background: var(--bg); }
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 36px 28px;
+  margin: 22px 0;
+  text-align: center;
+}
+.badge {
+  display: inline-block; background: var(--accent-bg); color: var(--primary);
+  font-size: 0.82rem; font-weight: 700; padding: 5px 14px;
+  border-radius: 999px; margin-bottom: 14px;
+}
+h1 { font-size: 1.85rem; font-weight: 900; line-height: 1.45; margin-bottom: 14px; color: var(--text); }
+.hero p.lead {
+  font-size: 1.04rem; color: var(--muted); max-width: 780px; margin: 0 auto 24px;
+}
+.cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px; margin: 24px 0;
+}
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 14px; padding: 22px;
+}
+.card h2, .card h3 { font-size: 1.12rem; margin-bottom: 8px; color: var(--text); }
+.card p, .card li { color: var(--muted); font-size: 0.93rem; }
+.card ul { padding-right: 18px; margin-top: 8px; }
+.card li { margin-bottom: 6px; }
+section.prose {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 16px; padding: 32px; margin: 22px 0;
+}
+section.prose h2 {
+  font-size: 1.38rem; font-weight: 800; margin: 28px 0 12px;
+  padding-bottom: 8px; border-bottom: 1px solid var(--border);
+}
+section.prose h2:first-child { margin-top: 0; }
+section.prose h3 { font-size: 1.12rem; font-weight: 700; margin: 20px 0 8px; color: #1e293b; }
+section.prose p { margin-bottom: 14px; color: #334155; }
+section.prose ul, section.prose ol { padding-right: 22px; margin-bottom: 16px; color: #334155; }
+section.prose li { margin-bottom: 8px; }
+.callout {
+  padding: 16px 20px; border-radius: 12px; margin: 18px 0; font-size: 0.94rem;
+}
+.callout-warn { background: var(--warn-bg); border: 1px solid var(--warn-border); color: var(--warn-text); }
+.callout-ok { background: var(--ok-bg); border: 1px solid var(--ok-border); color: var(--ok-text); }
+.callout-info { background: var(--accent-bg); border: 1px solid #bfdbfe; color: #1e40af; }
+code {
+  background: #f1f5f9; padding: 2px 6px; border-radius: 5px;
+  font-family: ui-monospace, monospace; font-size: 0.88em; direction: ltr; display: inline-block;
+}
+table {
+  width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 0.92rem;
+}
+th, td { border: 1px solid var(--border); padding: 11px 14px; text-align: right; }
+th { background: var(--bg); font-weight: 700; color: var(--text); }
+.price-tag { font-size: 1.3rem; font-weight: 900; color: var(--primary); margin: 8px 0; }
+.faq-item { border-bottom: 1px solid var(--border); padding: 14px 0; }
+.faq-item:last-child { border-bottom: none; }
+.faq-q { font-weight: 700; color: var(--text); margin-bottom: 6px; }
+.faq-a { color: var(--muted); font-size: 0.94rem; }
+details.tech-accordion {
+  background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
+  padding: 12px 16px; margin-top: 12px;
+}
+details.tech-accordion summary {
+  cursor: pointer; font-weight: 700; color: var(--primary); list-style: none;
+}
+details.tech-accordion summary::-webkit-details-marker { display: none; }
+details.tech-accordion[open] summary { margin-bottom: 10px; }
+.support-banner {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 16px; padding: 24px 28px; margin: 26px 0 8px;
+}
+.support-banner h2 { font-size: 1.2rem; font-weight: 800; margin-bottom: 8px; color: var(--text); }
+.support-banner p { color: var(--muted); font-size: 0.94rem; margin-bottom: 14px; }
+.support-topics { display: flex; flex-wrap: wrap; gap: 10px; }
+.support-topics a {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--accent-bg); color: var(--primary-dark);
+  border: 1px solid #bfdbfe; border-radius: 10px;
+  padding: 9px 14px; font-size: 0.88rem; font-weight: 600;
+  text-decoration: none; transition: .15s;
+}
+.support-topics a:hover { background: #dbeafe; text-decoration: none; }
+.badge-soon {
+  display: inline-block; background: #fef3c7; color: #92400e;
+  border: 1px solid #fde68a; font-size: 0.75rem; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; margin-right: 6px;
+}
+footer {
+  margin-top: 48px; padding: 36px 0; border-top: 1px solid var(--border);
+  background: var(--surface); color: var(--muted); font-size: 0.88rem;
+}
+.ftr-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 24px; margin-bottom: 24px;
+}
+.ftr-grid h4 { color: var(--text); margin-bottom: 10px; font-size: 0.96rem; }
+.ftr-grid ul { list-style: none; }
+.ftr-grid li { margin-bottom: 6px; }
+@media (max-width: 640px) {
+  h1 { font-size: 1.48rem; }
+  .hero { padding: 24px 16px; }
+  section.prose { padding: 20px 16px; }
+}
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lookanet.app/#organization", "name": "لوکانِت (LooKaNet) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت", "url": "https://lookanet.app/", "sameAs": ["https://roozaneh.github.io/", "https://t.me/RoozanehNet"]}, {"@type": "WebSite", "@id": "https://lookanet.app/#website", "url": "https://lookanet.app/", "name": "لوکانِت (LooKaNet) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت", "publisher": {"@id": "https://lookanet.app/#organization"}, "inLanguage": "fa-IR"}, {"@type": "Article", "@id": "https://lookanet.app/guides/v2rayn-tun-mode#webpage", "url": "https://lookanet.app/guides/v2rayn-tun-mode", "name": "آموزش فعال‌سازی حالت TUN در v2rayN ویندوز برای بازی و برنامه‌ها | لوکانت", "headline": "آموزش فعال‌سازی حالت TUN در v2rayN ویندوز برای بازی و برنامه‌ها | لوکانت", "description": "راهنمای قدم‌به‌گام فعال کردن حالت TUN Mode در v2rayN ویندوز ۱۰ و ۱۱، رفع خطای Start TUN Failed، تنظیم هسته sing-box و قانون Bypass ایران برای گیمرها.", "isPartOf": {"@id": "https://lookanet.app/#website"}, "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "fa-IR"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "خانه", "item": "https://lookanet.app/"}, {"@type": "ListItem", "position": 2, "name": "حالت TUN ویندوز", "item": "https://lookanet.app/guides/v2rayn-tun-mode"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "آیا حالت TUN برای بازی‌هایی مثل کالاف دیوتی، وارزون و ولورانت کار می‌کند؟", "acceptedAnswer": {"@type": "Answer", "text": "بله، چون حالت TUN ترافیک UDP لانچرهای بازی را مستقیماً به عنوان یک کارت شبکه واقعی به سرور هدایت می‌کند."}}, {"@type": "Question", "name": "چرا بعد از بستن v2rayN در حالت System Proxy گاهی اینترنت ویندوز قطع می‌ماند؟", "acceptedAnswer": {"@type": "Answer", "text": "اگر ویندوز ناگهانی خاموش شود، تنظیم پروکسی سیستم در رجیستری ویندوز باقی می‌ماند؛ اما مزیت بزرگ TUN این است که به محض بسته شدن برنامه، کارت شبکه مجازی حذف و اینترنت بلافاصله به حالت عادی برمی‌گردد."}}]}]}</script>
+  <!-- GoatCounter Analytics -->
+  <script data-goatcounter="https://roozaneh.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <!-- Microsoft Clarity Tracking (with localhost guard) -->
+  <script type="text/javascript">
+    if (location.hostname !== '127.0.0.1' && location.hostname !== 'localhost') {
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zip7qlr39v");
+    }
+  </script>
+  <!-- Umami Analytics -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="8f704d9b-b967-4e18-9dc1-bbb9d14583bb"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="/" class="brand">🌐 لوکانِت <span>LooKaNet | روزنه نت</span></a>
+      <nav><a href="/" class="">خانه</a><a href="/ip-sabet" class="">آی‌پی ثابت</a><a href="/iphone-vpn" class="">آیفون</a><a href="/mobile-operators" class="">همراه اول و ایرانسل</a><a href="/gaming-pc" class="">ویندوز و گیمینگ</a><a href="/guides/v2ray-no-internet" class="active">آموزش و عیب‌یابی</a><a href="/about" class="">درباره لوکانت</a></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="/">خانه</a> <span>/</span> <span>حالت TUN ویندوز</span></div>
+    <div class="hero">
+      <span class="badge">راهنمای تخصصی ویندوز و گیمینگ</span>
+      <h1>آموزش کامل حالت TUN در v2rayN ویندوز برای بازی‌ها و دیسکورد</h1>
+      <p class="lead">چطور به جای System Proxy محدود، کارت شبکه مجازی TUN را روی ویندوز ۱۰ و ۱۱ فعال کنیم تا همه بازی‌ها، استیم و نرم‌افزارها متصل شوند.</p>
+      <div class="cta-row">
+        <a href="https://t.me/RoozanehNetBot?start=dl_clients" target="_blank" rel="noopener" class="btn">🚀 دریافت تست رایگان ویندوز در ربات</a>
+        <a href="/quality-check" class="btn btn-outline">🧪 روش تست رایگان ۲ گیگابایتی و بررسی کیفیت IP</a>
+      </div>
+    </div>
+
+    
+<section class="prose">
+  <h2>حالت TUN در v2rayN چیست و چرا برای بازی و ویندوز الزامی است؟</h2>
+  <p>در ویندوز ۱۰ و ۱۱ (و مک)، دو روش برای عبور دادن ترافیک از V2Ray وجود دارد: <strong>System Proxy</strong> (که فقط تنظیمات پروکسی HTTP را تغییر می‌دهد و بسیاری از بازی‌ها، دیسکورد و درخواست‌های <bdi>WebRTC</bdi> / <bdi>UDP/53</bdi> از آن عبور نمی‌کنند) و <strong>TUN Mode</strong> (که یک کارت شبکه مجازی کامل ایجاد کرده و تمام ترافیک TCP و UDP کل سیستم را هدایت و از نشت جلوگیری می‌کند).</p>
+
+  <h2>مراحل دقیق فعال‌سازی TUN بدون خطای دسترسی در ویندوز</h2>
+  <ol>
+    <li><strong>اجرا به عنوان مدیر (Run as Administrator):</strong> برای ساخت کارت شبکه مجازی TUN، ویندوز نیاز به دسترسی ادمین دارد. روی آیکون <code>v2rayN.exe</code> کلیک راست کرده و <strong>Run as administrator</strong> را بزنید (یا در Properties > Compatibility تیک اجرای همیشگی به عنوان Admin را فعال کنید).</li>
+    <li><strong>انتخاب هسته Core مناسب:</strong> در نسخه جدید v2rayN، هسته پیش‌فرض <code>sing-box</code> بهترین سازگاری و پایداری را با حالت TUN دارد.</li>
+    <li><strong>روشن کردن تیک Enable TUN:</strong> در نوار پایینی پنجره اصلی برنامه، تیک <strong>Enable TUN</strong> را روشن کنید و در بخش System Proxy حالت را روی <strong>Clear system proxy</strong> بگذارید تا تداخلی پیش نیاید.</li>
+    <li><strong>فعال‌سازی Bypass ایران:</strong> در بخش <em>Routing > Routing setting</em> گزینه <strong>Bypass main land / Iran</strong> یا قوانین مسیریابی داخلی را انتخاب کنید تا سایت‌های ایرانی و بانک‌ها بدون VPN باز شوند.</li>
+  </ol>
+
+  <h3>چک‌لیست رفع خطاهای رایج حالت TUN</h3>
+  <ul>
+    <li>اگر هنگام روشن کردن TUN خطای <code>Start TUN failed</code> گرفتید، اطمینان حاصل کنید که برنامه با دسترسی Administrator اجرا شده است و فایل <code>sing-box.exe</code> در پوشه <code>bin</code> توسط آنتی‌ویروس ویندوز حذف نشده باشد.</li>
+    <li>اگر پینگ در بازی ناگهان بالا رفت، ترافیک مربوط به برنامه دانلودی پس‌زمینه (مثل آپدیت خودکار ویندوز) را ببندید.</li>
+  </ul>
+</section>
+
+    <section class="prose"><h2>سوالات متداول و ابهامات رایج</h2><div class="faq-item"><div class="faq-q">آیا حالت TUN برای بازی‌هایی مثل کالاف دیوتی، وارزون و ولورانت کار می‌کند؟</div><div class="faq-a">بله، چون حالت TUN ترافیک UDP لانچرهای بازی را مستقیماً به عنوان یک کارت شبکه واقعی به سرور هدایت می‌کند.</div></div><div class="faq-item"><div class="faq-q">چرا بعد از بستن v2rayN در حالت System Proxy گاهی اینترنت ویندوز قطع می‌ماند؟</div><div class="faq-a">اگر ویندوز ناگهانی خاموش شود، تنظیم پروکسی سیستم در رجیستری ویندوز باقی می‌ماند؛ اما مزیت بزرگ TUN این است که به محض بسته شدن برنامه، کارت شبکه مجازی حذف و اینترنت بلافاصله به حالت عادی برمی‌گردد.</div></div></section>
+
+    <section class="support-banner" aria-label="پشتیبانی انسانی ۲۴/۷">
+      <h2>آیا نیاز به پشتیبانی انسانی دارید؟ <span style="font-weight:500;font-size:0.88rem;color:var(--muted);">(پاسخ‌گویی ۲۴/۷، به‌ویژه در تمام تایم شب ایران)</span></h2>
+      <p>موضوع خود را انتخاب کنید تا مستقیم با پیام آماده وارد گفت‌وگو با <code>@RoozanehHelp</code> شوید:</p>
+      <div class="support-topics">
+        <a href="https://t.me/RoozanehHelp?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%AF%D8%B1%20%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%20%DB%8C%D8%A7%20%DA%AF%D8%B1%D9%81%D8%AA%D9%86%20%D9%BE%DB%8C%D9%86%DA%AF%20%D9%85%D8%B4%DA%A9%D9%84%20%D8%AF%D8%A7%D8%B1%D9%85." target="_blank" rel="noopener" data-clarity-event="support_ping_issue">💬 مشکل در اتصال یا گرفتن پینگ</a>
+        <a href="https://t.me/RoozanehHelp?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A7%D8%B6%D8%A7%D9%81%D9%87%20%DA%A9%D8%B1%D8%AF%D9%86%20%D9%84%DB%8C%D9%86%DA%A9%20%D8%B3%D8%A7%D8%A8%20%D9%88%20%D9%86%D8%B5%D8%A8%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%20%D9%86%DB%8C%D8%A7%D8%B2%20%D8%A8%D9%87%20%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%DB%8C%20%D8%AF%D8%A7%D8%B1%D9%85." target="_blank" rel="noopener" data-clarity-event="support_sub_setup">📲 راهنمای اضافه کردن لینک ساب و نصب برنامه</a>
+        <a href="https://t.me/RoozanehHelp?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%BE%DB%8C%DA%AF%DB%8C%D8%B1%DB%8C%20%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%20%D9%88%20%D8%AA%D8%A7%DB%8C%DB%8C%D8%AF%20%D9%81%DB%8C%D8%B4%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener" data-clarity-event="support_payment_verify">🧾 پیگیری تایید فیش پرداخت یا تمدید</a>
+        <a href="https://t.me/RoozanehHelp?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%DB%8C%D8%A7%20%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C%20%D8%B6%D9%85%D8%A7%D9%86%D8%AA%20%DB%B2%DB%B4%20%D8%B3%D8%A7%D8%B9%D8%AA%D9%87%20%D8%AF%D8%A7%D8%B1%D9%85." target="_blank" rel="noopener" data-clarity-event="support_refund_prebuy">🛡️ مشاوره پیش از خرید و درخواست عودت وجه (ضمانت ۲۴ ساعته)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="ftr-grid">
+        <div>
+          <h4>لوکانِت و مجموعه روزنه نت</h4>
+          <p><strong>لوکانِت (<bdi>LooKaNet</bdi>) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت</strong>؛ با سرورهای اختصاصی <strong>هلند (آمستردام)</strong>، <strong>انگلیس (لندن)</strong> و <strong>تانل ملی نیم‌بها</strong> برای تمام اپراتورهای ایران.</p>
+        </div>
+        <div>
+          <h4>لایه تجاری و راهکارها</h4>
+          <ul>
+            <li><a href="/">صفحه اصلی و تعرفه پلن‌ها</a></li>
+            <li><a href="/ip-sabet">آی‌پی ثابت هلند و انگلیس (ترید و AI)</a></li>
+            <li><a href="/iphone-vpn">راهنمای اتصال در آیفون (iOS)</a></li>
+            <li><a href="/mobile-operators">تنظیمات همراه اول، ایرانسل و تمام اپراتورها</a></li>
+            <li><a href="/gaming-pc">راهنمای ویندوز ۱۰/۱۱ و گیمینگ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>لایه آموزشی و عیب‌یابی</h4>
+          <ul>
+            <li><a href="/guides/v2ray-no-internet">چرا V2Ray وصل می‌شود ولی نت ندارد؟</a></li>
+            <li><a href="/guides/vless-reality-vs-vmess">مقایسه VLESS Reality، xhttp و تانل ملی</a></li>
+            <li><a href="/guides/v2rayng-setup">آموزش کامل v2rayNG و Fragment</a></li>
+            <li><a href="/guides/v2rayn-tun-mode">آموزش حالت TUN در v2rayN ویندوز</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>شفافیت و اعتماد (E-E-A-T)</h4>
+          <ul>
+            <li><a href="/about">درباره لوکانِت و روزنه نت</a></li>
+            <li><a href="/quality-check">نحوه تست پینگ و سلامت IP قبل از خرید</a></li>
+            <li><a href="/terms">شرایط استفاده، Rollover و عودت ۲۴ ساعته</a></li>
+            <li><a href="/privacy">سیاست حریم خصوصی و No-Logs</a></li>
+            <li><a href="https://roozaneh.github.io/v2ray-clients-download/" target="_blank" rel="noopener">مخزن دانلود مستقیم کلاینت‌ها در گیت‌هاب</a></li>
+          </ul>
+        </div>
+      </div>
+      <div style="text-align:center; border-top:1px solid var(--border); padding-top:16px;">
+        © ۲۰۲۶ لوکانِت (<bdi>LooKaNet</bdi>) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت — پشتیبانی ۲۴/۷: <a href="https://t.me/RoozanehHelp" target="_blank" rel="noopener">@RoozanehHelp</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      document.addEventListener("click", function (e) {
+        var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+        if (!a) return;
+        var href = a.getAttribute("href") || "";
+        var utm = new URLSearchParams(window.location.search).get("utm_source") || "none";
+        var hasUmami = typeof window.umami !== "undefined" && typeof window.umami.track === "function";
+        var hasClarity = typeof window.clarity === "function";
+
+        if (href.indexOf("t.me/RoozanehNetBot") !== -1) {
+          var startTag = "direct";
+          try { startTag = new URL(href, window.location.origin).searchParams.get("start") || "direct"; } catch (_) {}
+          if (hasUmami) {
+            window.umami.track("bot_cta_click", {
+              section: window.location.pathname,
+              tag: startTag,
+              utm_source: utm,
+              referrer: document.referrer || "direct"
+            });
+          }
+          if (hasClarity) { window.clarity("event", "bot_cta_click"); }
+        } else if (href.indexOf("github.com/") !== -1 && (href.indexOf("/releases") !== -1 || href.indexOf(".apk") !== -1 || href.indexOf(".zip") !== -1 || href.indexOf(".exe") !== -1)) {
+          if (hasUmami) {
+            window.umami.track("client_download_click", {
+              section: window.location.pathname,
+              target: href.slice(0, 120),
+              utm_source: utm
+            });
+          }
+          if (hasClarity) { window.clarity("event", "client_download_click"); }
+        } else if (href.indexOf("t.me/RoozanehHelp") !== -1) {
+          var ev = a.getAttribute("data-clarity-event") || "support_click";
+          if (hasClarity) { window.clarity("event", ev); }
+          if (hasUmami) { window.umami.track("support_click", { section: window.location.pathname, topic: ev }); }
+        }
+      });
+      document.addEventListener("toggle", function (e) {
+        if (e.target && e.target.tagName === "DETAILS" && typeof window.clarity === "function") {
+          window.clarity("event", "accordion_toggle");
+        }
+      }, true);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+# لوکانِت (LooKaNet) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت
+> لوکانِت (LooKaNet) پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت (roozaneh.github.io) است: سرورهای اختصاصی هلند (آمستردام) و انگلیس (لندن) + تانل ملی ایران با ترافیک نیم‌بها تا یک‌سوم، آی‌پی ثابت تمیز ضدنشت، تست رایگان ۲ گیگابایتی ۴۸ ساعته، پلن‌های یک‌ماهه ۲۵ گیگ (۲۱۵,۰۰۰ تومان)، ۴۵ گیگ (۲۹۵,۰۰۰ تومان) و ۷۵ گیگ (۳۹۵,۰۰۰ تومان)، بدون محدودیت تعداد دستگاه هم‌زمان، انتقال ۱۰۰٪ حجم باقیمانده (Data Rollover)، پرداخت کارت‌به‌کارت ریالی (کریپتو به‌زودی) و ضمانت ۲۴ ساعته عودت وجه.
+
+## لایه ۱: خدمات و راهکارهای تخصصی
+- [صفحه اصلی و تعرفه‌ها](https://lookanet.app/)
+- [راهنمای آی‌پی ثابت هلند و انگلیس (ترید و AI)](https://lookanet.app/ip-sabet)
+- [راهنمای جامع VPN آیفون (V2Box و Streisand)](https://lookanet.app/iphone-vpn)
+- [بهینه‌سازی همراه اول، ایرانسل و تمام اپراتورهای ایران](https://lookanet.app/mobile-operators)
+- [راهنمای ویندوز ۱۰/۱۱، حالت TUN و گیمینگ](https://lookanet.app/gaming-pc)
+
+## لایه ۲: آموزش و عیب‌یابی فنی
+- [چرا V2Ray وصل می‌شود ولی اینترنت ندارد؟](https://lookanet.app/guides/v2ray-no-internet)
+- [پروتکل VLESS Reality و xhttp چیست؟ مقایسه با VMess و تانل ملی](https://lookanet.app/guides/vless-reality-vs-vmess)
+- [آموزش جامع v2rayNG اندروید و فعال‌سازی Fragment](https://lookanet.app/guides/v2rayng-setup)
+- [آموزش فعال‌سازی حالت TUN در v2rayN ویندوز](https://lookanet.app/guides/v2rayn-tun-mode)
+
+## لایه ۳: شفافیت، اعتماد و قوانین
+- [درباره لوکانِت و مجموعه روزنه نت](https://lookanet.app/about)
+- [روش بررسی کیفیت، نشت DNS و پینگ قبل از خرید](https://lookanet.app/quality-check)
+- [شرایط استفاده، انتقال ۱۰۰٪ حجم و ضمانت ۲۴ ساعته](https://lookanet.app/terms)
+- [سیاست حریم خصوصی و No-Logs](https://lookanet.app/privacy)
+
+## راه‌های ارتباطی
+- [ربات تلگرام دریافت تست رایگان و خرید](https://t.me/RoozanehNetBot?start=site_home)
+- [پشتیبانی ۲۴/۷ انسانی](https://t.me/RoozanehHelp)
+- [مخزن دانلود مستقیم کلاینت‌های متن‌باز در گیت‌هاب](https://roozaneh.github.io/v2ray-clients-download/)

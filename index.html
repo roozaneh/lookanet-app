@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="oqUmGDdL_rLg-AEObSL7Ot-Wztc7XuesBlavHZYY_78" />
+  <title>لوکانِت (LooKaNet) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت</title>
+  <meta name="description" content="لوکانِت (LooKaNet) پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت با سرورهای اختصاصی هلند، انگلیس و تانل ملی نیم‌بها، آی‌پی ثابت تمیز، تست رایگان ۲ گیگابایتی ۴۸ ساعته و پشتیبانی ۲۴/۷." />
+  <meta name="keywords" content="لوکانِت, روزنه نت, خرید vpn, خرید وی پی ان, آموزش v2ray, فیلتر شکن همراه اول, فیلتر شکن ایرانسل, تانل ملی نیم‌بها, آی پی ثابت هلند و انگلیس" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://lookanet.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="لوکانِت (LooKaNet) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت" />
+  <meta property="og:description" content="لوکانِت (LooKaNet) پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت با سرورهای اختصاصی هلند، انگلیس و تانل ملی نیم‌بها، آی‌پی ثابت تمیز، تست رایگان ۲ گیگابایتی ۴۸ ساعته و پشتیبانی ۲۴/۷." />
+  <meta property="og:url" content="https://lookanet.app/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --accent-bg: #eff6ff;
+  --warn-bg: #fffbeb;
+  --warn-border: #fde68a;
+  --warn-text: #92400e;
+  --ok-bg: #ecfdf5;
+  --ok-border: #a7f3d0;
+  --ok-text: #065f46;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.9;
+  direction: rtl;
+}
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 50;
+}
+.nav-wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 0; gap: 14px; flex-wrap: wrap;
+}
+.brand {
+  font-size: 1.2rem; font-weight: 800; color: var(--text);
+  display: flex; align-items: center; gap: 8px;
+}
+.brand span { color: var(--primary); }
+nav { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+nav a {
+  color: var(--muted); font-size: 0.88rem; font-weight: 500;
+  padding: 6px 10px; border-radius: 8px; transition: .15s;
+}
+nav a:hover, nav a.active {
+  background: var(--accent-bg); color: var(--primary); text-decoration: none;
+}
+.breadcrumb {
+  font-size: 0.85rem; color: var(--muted); margin: 16px 0 -8px;
+  display: flex; gap: 6px; flex-wrap: wrap; align-items: center;
+}
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  background: var(--primary); color: #fff !important; font-weight: 700;
+  padding: 11px 22px; border-radius: 10px; border: none; cursor: pointer;
+  transition: .15s; font-size: 0.95rem; text-decoration: none !important;
+}
+.btn:hover { background: var(--primary-dark); transform: translateY(-1px); }
+.btn-outline {
+  background: var(--surface); color: var(--text) !important;
+  border: 1px solid var(--border);
+}
+.btn-outline:hover { background: var(--bg); }
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 36px 28px;
+  margin: 22px 0;
+  text-align: center;
+}
+.badge {
+  display: inline-block; background: var(--accent-bg); color: var(--primary);
+  font-size: 0.82rem; font-weight: 700; padding: 5px 14px;
+  border-radius: 999px; margin-bottom: 14px;
+}
+h1 { font-size: 1.85rem; font-weight: 900; line-height: 1.45; margin-bottom: 14px; color: var(--text); }
+.hero p.lead {
+  font-size: 1.04rem; color: var(--muted); max-width: 780px; margin: 0 auto 24px;
+}
+.cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px; margin: 24px 0;
+}
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 14px; padding: 22px;
+}
+.card h2, .card h3 { font-size: 1.12rem; margin-bottom: 8px; color: var(--text); }
+.card p, .card li { color: var(--muted); font-size: 0.93rem; }
+.card ul { padding-right: 18px; margin-top: 8px; }
+.card li { margin-bottom: 6px; }
+section.prose {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 16px; padding: 32px; margin: 22px 0;
+}
+section.prose h2 {
+  font-size: 1.38rem; font-weight: 800; margin: 28px 0 12px;
+  padding-bottom: 8px; border-bottom: 1px solid var(--border);
+}
+section.prose h2:first-child { margin-top: 0; }
+section.prose h3 { font-size: 1.12rem; font-weight: 700; margin: 20px 0 8px; color: #1e293b; }
+section.prose p { margin-bottom: 14px; color: #334155; }
+section.prose ul, section.prose ol { padding-right: 22px; margin-bottom: 16px; color: #334155; }
+section.prose li { margin-bottom: 8px; }
+.callout {
+  padding: 16px 20px; border-radius: 12px; margin: 18px 0; font-size: 0.94rem;
+}
+.callout-warn { background: var(--warn-bg); border: 1px solid var(--warn-border); color: var(--warn-text); }
+.callout-ok { background: var(--ok-bg); border: 1px solid var(--ok-border); color: var(--ok-text); }
+.callout-info { background: var(--accent-bg); border: 1px solid #bfdbfe; color: #1e40af; }
+code {
+  background: #f1f5f9; padding: 2px 6px; border-radius: 5px;
+  font-family: ui-monospace, monospace; font-size: 0.88em; direction: ltr; display: inline-block;
+}
+table {
+  width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 0.92rem;
+}
+th, td { border: 1px solid var(--border); padding: 11px 14px; text-align: right; }
+th { background: var(--bg); font-weight: 700; color: var(--text); }
+.price-tag { font-size: 1.3rem; font-weight: 900; color: var(--primary); margin: 8px 0; }
+.faq-item { border-bottom: 1px solid var(--border); padding: 14px 0; }
+.faq-item:last-child { border-bottom: none; }
+.faq-q { font-weight: 700; color: var(--text); margin-bottom: 6px; }
+.faq-a { color: var(--muted); font-size: 0.94rem; }
+details.tech-accordion {
+  background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
+  padding: 12px 16px; margin-top: 12px;
+}
+details.tech-accordion summary {
+  cursor: pointer; font-weight: 700; color: var(--primary); list-style: none;
+}
+details.tech-accordion summary::-webkit-details-marker { display: none; }
+details.tech-accordion[open] summary { margin-bottom: 10px; }
+.support-banner {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 16px; padding: 24px 28px; margin: 26px 0 8px;
+}
+.support-banner h2 { font-size: 1.2rem; font-weight: 800; margin-bottom: 8px; color: var(--text); }
+.support-banner p { color: var(--muted); font-size: 0.94rem; margin-bottom: 14px; }
+.support-topics { display: flex; flex-wrap: wrap; gap: 10px; }
+.support-topics a {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--accent-bg); color: var(--primary-dark);
+  border: 1px solid #bfdbfe; border-radius: 10px;
+  padding: 9px 14px; font-size: 0.88rem; font-weight: 600;
+  text-decoration: none; transition: .15s;
+}
+.support-topics a:hover { background: #dbeafe; text-decoration: none; }
+.badge-soon {
+  display: inline-block; background: #fef3c7; color: #92400e;
+  border: 1px solid #fde68a; font-size: 0.75rem; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; margin-right: 6px;
+}
+footer {
+  margin-top: 48px; padding: 36px 0; border-top: 1px solid var(--border);
+  background: var(--surface); color: var(--muted); font-size: 0.88rem;
+}
+.ftr-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 24px; margin-bottom: 24px;
+}
+.ftr-grid h4 { color: var(--text); margin-bottom: 10px; font-size: 0.96rem; }
+.ftr-grid ul { list-style: none; }
+.ftr-grid li { margin-bottom: 6px; }
+@media (max-width: 640px) {
+  h1 { font-size: 1.48rem; }
+  .hero { padding: 24px 16px; }
+  section.prose { padding: 20px 16px; }
+}
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lookanet.app/#organization", "name": "لوکانِت (LooKaNet) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت", "url": "https://lookanet.app/", "sameAs": ["https://roozaneh.github.io/", "https://t.me/RoozanehNet"]}, {"@type": "WebSite", "@id": "https://lookanet.app/#website", "url": "https://lookanet.app/", "name": "لوکانِت (LooKaNet) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت", "publisher": {"@id": "https://lookanet.app/#organization"}, "inLanguage": "fa-IR"}, {"@type": "WebPage", "@id": "https://lookanet.app/#webpage", "url": "https://lookanet.app/", "name": "لوکانِت (LooKaNet) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت", "headline": "لوکانِت (LooKaNet) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت", "description": "لوکانِت (LooKaNet) پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت با سرورهای اختصاصی هلند، انگلیس و تانل ملی نیم‌بها، آی‌پی ثابت تمیز، تست رایگان ۲ گیگابایتی ۴۸ ساعته و پشتیبانی ۲۴/۷.", "isPartOf": {"@id": "https://lookanet.app/#website"}, "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "fa-IR"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "خانه", "item": "https://lookanet.app/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "تست رایگان روزنه نت و لوکانِت چه شرایطی دارد و چطور فعال می‌شود؟", "acceptedAnswer": {"@type": "Answer", "text": "تست رایگان شامل ۲ گیگابایت حجم با اعتبار ۴۸ ساعت روی سرورهای تانل و مستقیم است و هر کاربر یک بار می‌تواند از طریق ربات @RoozanehNetBot آن را به‌صورت آنی دریافت کند."}}, {"@type": "Question", "name": "نسبت بین «روزنه نت» (roozaneh.github.io) و «لوکانِت» (lookanet.app) چیست؟", "acceptedAnswer": {"@type": "Answer", "text": "برند اصلی سرویس «روزنه نت» است و پلتفرم «لوکانِت» (lookanet.app) جزئی از مجموعه روزنه نت محسوب می‌شود؛ هر دو به یک زیرساخت، یک ربات (@RoozanehNetBot) و یک تیم پشتیبانی (@RoozanehHelp) متصل هستند."}}, {"@type": "Question", "name": "چطور لینک اشتراک (Subscription) را وارد کنم و بهترین سرور را انتخاب کنم؟", "acceptedAnswer": {"@type": "Answer", "text": "لینک اشتراک دریافتی از ربات را کپی کرده، در بخش افزودن اشتراک برنامه (v2rayNG در اندروید، V2Box در آیفون یا v2rayN در ویندوز/مک/لینوکس) وارد و به‌روزرسانی کنید؛ سپس یک بار تست پینگ بگیرید و به سروری با کمترین عدد پینگ (غیر از -1) متصل شوید."}}, {"@type": "Question", "name": "چرا همه کاربران یک لیست حدود ۱۰تایی کانفیگ دریافت می‌کنند؟ آیا برای هر اپراتور تنظیم خاصی لازم است؟", "acceptedAnswer": {"@type": "Answer", "text": "خیر؛ هر اشتراک حدود ۱۰ کانفیگ بهینه‌سازی‌شده (VLESS Reality، VLESS xhttp مستقیم و CDN و تانل ملی TCP TLS) دارد که روی تمام اپراتورهای موبایل و ثابت ایران کار می‌کنند و نیازی به تنظیمات دستی پیچیده نیست."}}, {"@type": "Question", "name": "ترافیک سرورهای تانل ملی چطور محاسبه می‌شود؟ آیا واقعاً نیم‌بهاست؟", "acceptedAnswer": {"@type": "Answer", "text": "بله؛ ترافیک سرورهای تانل ملی روزنه نت در سامانه لینک ایرانی به‌عنوان ترافیک داخلی ثبت شده و مصرف اینترنت شما روی آن‌ها نیم‌بها تا یک‌سوم محاسبه می‌شود."}}, {"@type": "Question", "name": "آیا آی‌پی سرویس‌ها ثابت و تمیز است و برای هوش مصنوعی و ترید مناسب است؟", "acceptedAnswer": {"@type": "Answer", "text": "بله؛ روی تمام پلن‌ها (انگلیس، هلند و تانل ملی) آی‌پی ثابت، تمیز، ضدنشت، ضدتبلیغات و ضد فیشینگ ارائه می‌شود و دسترسی پایدار به ChatGPT، Gemini، YouTube و صرافی‌ها دارد."}}, {"@type": "Question", "name": "چطور مطمئن شوم آی‌پی یا DNS سیستمم نشت ندارد؟", "acceptedAnswer": {"@type": "Answer", "text": "می‌توانید با تست رایگان ۲ گیگابایتی در سایت‌هایی مثل browserleaks.com یا ipleak.net اتصال خود را بررسی کنید. در ویندوز و مک، برای جلوگیری از نشت WebRTC و UDP/53 سیستم‌عامل، حتماً حالت TUN Mode را در v2rayN فعال کنید."}}, {"@type": "Question", "name": "آیا روی یک اشتراک می‌توان با چند گوشی و لپ‌تاپ هم‌زمان وصل شد؟", "acceptedAnswer": {"@type": "Answer", "text": "بله؛ سرویس روزنه نت و لوکانِت هیچ محدودیتی برای تعداد کاربر هم‌زمان ندارد و می‌توانید هم‌زمان روی موبایل، لپ‌تاپ و تبلت (در تمام سیستم‌عامل‌ها) از یک اشتراک استفاده کنید."}}, {"@type": "Question", "name": "اگر حجم اشتراک در پایان ماه تمام نشود، می‌سوزد؟", "acceptedAnswer": {"@type": "Answer", "text": "خیر؛ با قابلیت انتقال ۱۰۰٪ حجم باقیمانده (Data Rollover)، حجم مصرف‌نشده شما هنگام تمدید به دوره جدید منتقل می‌شود."}}, {"@type": "Question", "name": "روش پرداخت چگونه است و تحویل سرویس چقدر زمان می‌برد؟", "acceptedAnswer": {"@type": "Answer", "text": "در حال حاضر پرداخت از طریق کارت‌به‌کارت ریالی انجام می‌شود (پرداخت رمزارز/کریپتو به‌زودی اضافه می‌شود). تحویل اکانت تست آنی و خودکار است؛ تایید فیش پلن‌های پولی در شیفت ۱۳:۰۰ تا ۰۳:۰۰ بامداد بین ۵ تا ۶۰ دقیقه و در ساعات دیگر حدود ۳۰ دقیقه تا ۲–۳ ساعت انجام می‌شود."}}, {"@type": "Question", "name": "اگر سرویس روی اینترنت من وصل نشد، هزینه برگردانده می‌شود؟", "acceptedAnswer": {"@type": "Answer", "text": "بله؛ اگر در ۲۴ ساعت اول پس از خرید نتوانید متصل شوید، به @RoozanehHelp پیام می‌دهید تا تیم پشتیبانی یک نوبت بررسی و راهنمایی انجام دهد و اگر باز هم اتصال برقرار نشد، کل مبلغ بدون قید و شرط عودت داده می‌شود."}}, {"@type": "Question", "name": "ساعات پاسخ‌گویی پشتیبانی انسانی چطور است؟", "acceptedAnswer": {"@type": "Answer", "text": "پشتیبانی انسانی در @RoozanehHelp به‌صورت ۲۴/۷ (تمام روزهای هفته و تعطیلات، به‌ویژه تمام تایم شب به وقت ایران) فعال است."}}]}]}</script>
+  <!-- GoatCounter Analytics -->
+  <script data-goatcounter="https://roozaneh.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <!-- Microsoft Clarity Tracking (with localhost guard) -->
+  <script type="text/javascript">
+    if (location.hostname !== '127.0.0.1' && location.hostname !== 'localhost') {
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zip7qlr39v");
+    }
+  </script>
+  <!-- Umami Analytics -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="8f704d9b-b967-4e18-9dc1-bbb9d14583bb"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="/" class="brand">🌐 لوکانِت <span>LooKaNet | روزنه نت</span></a>
+      <nav><a href="/" class="active">خانه</a><a href="/ip-sabet" class="">آی‌پی ثابت</a><a href="/iphone-vpn" class="">آیفون</a><a href="/mobile-operators" class="">همراه اول و ایرانسل</a><a href="/gaming-pc" class="">ویندوز و گیمینگ</a><a href="/guides/v2ray-no-internet" class="">آموزش و عیب‌یابی</a><a href="/about" class="">درباره لوکانت</a></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb"><span>خانه</span></div>
+    <div class="hero">
+      <span class="badge">لوکانِت (LooKaNet) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت</span>
+      <h1>لوکانِت (LooKaNet) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت</h1>
+      <p class="lead">دسترسی پایدار، پرسرعت و بدون محدودیت به اینترنت آزاد با سرورهای اختصاصی هلند، انگلیس و تانل ملی نیم‌بها، بهینه‌سازی‌شده برای تمام اپراتورهای موبایل و اینترنت ثابت ایران؛ همراه با تست رایگان ۲ گیگابایتی ۴۸ ساعته.</p>
+      <div class="cta-row">
+        <a href="https://t.me/RoozanehNetBot?start=site_home" target="_blank" rel="noopener" class="btn">🚀 دریافت ۲ گیگابایت تست رایگان (۴۸ ساعته)</a>
+        <a href="/quality-check" class="btn btn-outline">🧪 روش تست رایگان ۲ گیگابایتی و بررسی کیفیت IP</a>
+      </div>
+    </div>
+
+    
+<section class="prose" style="margin-top:16px;">
+  <h2>ویژگی‌های ثابت روی تمام پلن‌های لوکانِت و روزنه نت</h2>
+  <ul>
+    <li><strong>آی‌پی ثابت تمیز و ضدنشت (IP/DNS):</strong> ضدتبلیغات و ضد فیشینگ؛ مناسب <code>ChatGPT</code>، <code>Gemini</code>، ترید، صرافی و یوتیوب.</li>
+    <li><strong>بدون محدودیت تعداد دستگاه هم‌زمان:</strong> قابل استفاده روی تمام سیستم‌عامل‌ها (اندروید، آیفون، ویندوز، مک و لینوکس).</li>
+    <li><strong>انتقال ۱۰۰٪ حجم باقیمانده (<bdi>Data Rollover</bdi>):</strong> حجم مصرف‌نشده هنگام تمدید به دوره جدید منتقل می‌شود.</li>
+    <li><strong>ترافیک نیم‌بها تا یک‌سوم:</strong> روی سرورهای تانل ملی ایران (ثبت‌شده در سامانه لینک ایرانی).</li>
+    <li><strong>ضمانت ۲۴ ساعته بازگشت وجه:</strong> در صورت عدم اتصال در ۲۴ ساعت اول پس از بررسی پشتیبانی، کل مبلغ بدون قید و شرط عودت داده می‌شود.</li>
+  </ul>
+</section>
+
+<div class="grid">
+  <div class="card">
+    <h3>🧪 اکانت تست رایگان</h3>
+    <div class="price-tag">۲ گیگابایت — ۴۸ ساعته (۰ تومان)</div>
+    <p>شامل سرورهای تانل ملی و مستقیم (هلند و انگلیس)، تحویل آنی و ۱۰۰٪ اتوماتیک در ربات برای هر کاربر یک‌بار.</p>
+  </div>
+  <div class="card">
+    <h3>📦 پلن ۲۵ گیگابایت (یک‌ماهه)</h3>
+    <div class="price-tag">۲۱۵,۰۰۰ تومان</div>
+    <ul>
+      <li>اتصال به سرورهای 🇳🇱 هلند (آمستردام) و 🇬🇧 انگلیس (لندن) + تانل ملی نیم‌بها</li>
+      <li>حدود ۱۰ کانفیگ بهینه بدون نیاز به تنظیم دستی</li>
+      <li>بدون محدودیت کاربر هم‌زمان و انتقال ۱۰۰٪ حجم</li>
+      <li>ضمانت بازگشت وجه ۲۴ ساعته</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>⭐ پلن ۴۵ گیگابایت (یک‌ماهه)</h3>
+    <div class="price-tag">۲۹۵,۰۰۰ تومان</div>
+    <ul>
+      <li>پرفروش‌ترین بسته با لوکیشن‌های هلند و انگلیس + تانل ملی</li>
+      <li>آی‌پی ثابت تمیز مناسب ترید و هوش مصنوعی (AI)</li>
+      <li>انتقال ۱۰۰٪ حجم باقیمانده (<bdi>Data Rollover</bdi>)</li>
+      <li>ضمانت بازگشت وجه ۲۴ ساعته</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>👑 پلن ۷۵ گیگابایت (یک‌ماهه)</h3>
+    <div class="price-tag">۳۹۵,۰۰۰ تومان</div>
+    <ul>
+      <li>مناسب کار تیمی، استریم، دانلود و ابزارهای AI</li>
+      <li>شامل تمام پروتکل‌های <code>VLESS Reality</code>، <code>xhttp</code> و تانل ملی</li>
+      <li>پشتیبانی انسانی ۲۴/۷ (<bdi>@RoozanehHelp</bdi>)</li>
+      <li>ضمانت بازگشت وجه ۲۴ ساعته</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>🗓️ پلن‌های چندماهه و لوکیشن آمریکا <span class="badge-soon">به‌زودی</span></h3>
+    <div class="price-tag" style="color:var(--muted);">به‌زودی</div>
+    <ul>
+      <li>بسته‌های چندماهه و سرورهای جدید (از جمله آمریکا) به‌زودی فعال می‌شوند</li>
+      <li>پرداخت رمزارز (کریپتو) نیز به‌زودی اضافه می‌گردد</li>
+    </ul>
+  </div>
+</div>
+
+<section class="prose">
+  <h2>لوکانِت (<bdi>LooKaNet</bdi>) و روزنه نت چه ارتباطی دارند؟</h2>
+  <p><strong>لوکانِت (<bdi>LooKaNet</bdi>) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت</strong> است. برند اصلی سرویس «روزنه نت» (<code>roozaneh.github.io</code>) بوده و پورتال <code>lookanet.app</code> جزئی از همین مجموعه است؛ هر دو به یک زیرساخت، یک ربات تحویل خودکار (<code>@RoozanehNetBot</code>) و یک تیم پشتیبانی ۲۴/۷ (<code>@RoozanehHelp</code>) متصل هستند.</p>
+  <div class="callout callout-info">
+    <strong>روش پرداخت و زمان تحویل:</strong> در حال حاضر پرداخت از طریق <strong>کارت‌به‌کارت ریالی</strong> انجام می‌شود (پرداخت رمزارز/کریپتو: <strong>به‌زودی</strong>). تحویل اکانت تست آنی و ۱۰۰٪ خودکار است؛ تایید فیش پلن‌های پولی در شیفت ۱۳:۰۰ تا ۰۳:۰۰ بامداد بین ۵ تا ۶۰ دقیقه و در ساعات دیگر حدود ۳۰ دقیقه تا ۲–۳ ساعت زمان می‌برد.
+  </div>
+
+  <h2>مقایسه صادقانه مشخصات فنی سرویس</h2>
+  <table>
+    <thead>
+      <tr><th>ویژگی</th><th>توضیح واقعی فنی</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>لوکیشن‌های فعال</strong></td><td><strong>هلند (آمستردام 🇳🇱)</strong>، <strong>انگلیس (لندن 🇬🇧)</strong> و <strong>تانل ملی ایران به هلند و انگلیس</strong> (دیتاسنتر یوتاسرور / خروجی کلودفلر) — آمریکا و موارد جدید به‌زودی</td></tr>
+      <tr><td><strong>پروتکل‌های فعال هسته</strong></td><td><code>VLESS Reality</code>، <code>VLESS xhttp</code> (مستقیم و CDN: کلودفلر، فستلی، جی‌کور) و <code>تانل ملی TCP TLS</code></td></tr>
+      <tr><td><strong>ترافیک نیم‌بها</strong></td><td>ترافیک سرورهای تانل داخلی <strong>نیم‌بها تا یک‌سوم</strong> محسوب می‌شود (ثبت‌شده در سامانه لینک ایرانی)</td></tr>
+      <tr><td><strong>کلاینت‌های اولویت‌دار</strong></td><td>اندروید: <code>v2rayNG</code> | آیفون: <code>V2Box</code> (و <code>Streisand</code>) | ویندوز، مک و لینوکس: <code>v2rayN</code></td></tr>
+      <tr><td><strong>انتقال حجم (Data Rollover)</strong></td><td>در صورت تمدید اشتراک پیش از انقضا، <strong>۱۰۰٪ حجم مصرف‌نشده</strong> به دوره بعدی منتقل می‌شود (<a href="/terms">مطالعه شرایط</a>)</td></tr>
+      <tr><td><strong>ضمانت عودت وجه</strong></td><td>اگر در ۲۴ ساعت اول پس از خرید نتوانید متصل شوید، پس از یک نوبت بررسی پشتیبانی در صورت عدم اتصال، کل مبلغ بدون قید و شرط عودت داده می‌شود</td></tr>
+    </tbody>
+  </table>
+</section>
+
+
+<section class="prose" id="how-it-works">
+  <h2>چرا اتصال روزنه نت و لوکانِت روی اینترنت ایران پایدار می‌ماند؟</h2>
+  <p><strong>لایه اول (توضیح ساده برای همه کاربران):</strong> سیستم‌های فیلترینگ امروزی فقط آدرس سایت‌ها را نمی‌بندند، بلکه الگوی ترافیک شما را هم بررسی می‌کنند تا اتصال VPN را تشخیص دهند. در مجموعه روزنه نت و لوکانِت، اتصال شما شبیه یک ترافیک کاملاً عادی وب‌گردی (HTTPS استاندارد) بسته‌بندی می‌شود و در صورت نیاز از مسیر تانل داخلی ایران عبور می‌کند تا هم سرعت باز شدن صفحات بالا بماند و هم حجم مصرفی شما تا یک‌سوم (نیم‌بها) محاسبه شود. شما نیاز به هیچ تنظیم پیچیده‌ای ندارید؛ فقط لینک اشتراک را در برنامه وارد می‌کنید و متصل می‌شوید.</p>
+  <details class="tech-accordion">
+    <summary>لایه دوم (جزئیات فنی برای متخصصان و هوش مصنوعی — کلیک کنید)</summary>
+    <p>هسته ارتباطی روزنه نت بر پایه پروتکل‌های مدرن <code>VLESS Reality</code>، <code>VLESS xhttp</code> (مستقیم و از طریق CDNهای <code>Cloudflare</code>، <code>Fastly</code> و <code>Gcore</code>) و <strong>تانل ملی <code>TCP TLS</code></strong> روی دیتاسنتر یوتاسرور (<bdi>YottaSrc</bdi>) پیاده‌سازی شده است. در هر اشتراک، حدود ۱۰ کانفیگ متنوع و بهینه‌سازی‌شده برای شبکه‌های ایران تحویل داده می‌شود تا بدون نیاز به تغییر دستی تنظیمات <bdi>Fragment</bdi> یا <bdi>MUX</bdi>، روی شبکه‌های موبایل و ثابت پایداری حداکثری برقرار باشد.</p>
+  </details>
+</section>
+
+
+<section class="prose" id="benchmark">
+  <h2>گزارش واقعی کیفیت آی‌پی و ضدنشت (تاییدشده — بدون افشای آی‌پی سرورها)</h2>
+  <ul>
+    <li><strong>امتیاز سلامت و ریسک IP (<bdi>Scamalytics</bdi>):</strong> سرور هلند <code>0 / 100</code> (کمترین ریسک ممکن) و سرور انگلیس <code>14 / 100</code> (وضعیت <bdi>Low Risk</bdi>).</li>
+    <li><strong>تشخیص <bdi>VPN / Proxy / Tor</bdi> و بلک‌لیست:</strong> هر دو سرور در <strong>۰ بلک‌لیست</strong> امنیتی (<code>DNSBL</code>) و بدون پرچم <bdi>Proxy/Tor</bdi>؛ میزان اشتراک‌گذاری IP بسیار خلوت (<strong>۱ تا ۱۰ کاربر</strong>).</li>
+    <li><strong>سازگاری با سرویس‌های حساس و هوش مصنوعی (تست مستقیم):</strong> <code>ChatGPT</code>، <code>OpenAI API</code>، <code>Google Gemini</code>، <code>YouTube</code>، <code>Google Search</code> و <code>Netflix</code> همگی بدون محدودیت منطقه‌ای یا بلاک IP (<code>HTTP 200</code> / دسترسی کامل).</li>
+    <li><strong>سرعت واکنش از ایران (<bdi>TCP Handshake</bdi> روی پورت ۴۴۳):</strong> حدود <code>83 ms</code> تا سرور هلند و <code>92 ms</code> تا سرور انگلیس.</li>
+    <li><strong>راستی‌آزمایی توسط خود شما:</strong> می‌توانید بلافاصله با <strong>تست رایگان ۲ گیگابایتی (۴۸ ساعته)</strong> روی سیستم خودتان در سایت‌هایی مثل <code>browserleaks.com</code> یا <code>ipleak.net</code> سلامت IP و DNS را بررسی کنید. <em>(توصیه امنیتی: در ویندوز و مک، برای جلوگیری از نشت <bdi>WebRTC</bdi> و <bdi>UDP/53</bdi>، حالت <bdi>TUN Mode</bdi> را در <code>v2rayN</code> فعال کنید.)</em></li>
+  </ul>
+</section>
+
+
+<section class="prose" id="supported-isps">
+  <h2>اپراتورهای پشتیبانی‌شده در ایران (موبایل، اینترنت ثابت و فیبر نوری)</h2>
+  <p>سرویس لوکانِت و روزنه نت برای تمام اپراتورهای تلفن همراه، اینترنت ثابت و فیبر نوری ایران بهینه‌سازی شده است:</p>
+  <ul>
+    <li><strong>اپراتورهای موبایل و MVNO:</strong> همراه اول (<code>MCI</code>)، ایرانسل (<code>MTN Irancell</code>)، رایتل (<code>Rightel</code>)، شاتل موبایل (<code>Shatel Mobile</code>)، آپتل (<code>Aptel</code>)، سامانتل (<code>Samantel</code>) و تالیا (<code>Taliya</code>).</li>
+    <li><strong>اینترنت ثابت، فیبر نوری و TD-LTE:</strong> مخابرات ایران (<code>TCI</code>)، شاتل (<code>Shatel</code>)، مبین‌نت (<code>MobinNet</code>)، آسیاتک (<code>Asiatech</code>)، پارس‌آنلاین (<code>ParsOnline</code>)، پیشگامان (<code>Pishgaman</code>)، های‌وب (<code>HiWeb</code>)، صبانت (<code>Sabanet</code>)، فن‌آوا (<code>Fanava</code>)، رهام‌داتک (<code>Raham</code>) و تمام خطوط فیبر نوری (<code>FTTH</code>) و مودم‌های <code>TD-LTE</code>.</li>
+  </ul>
+</section>
+
+
+<section class="prose">
+  <h2>دانشنامه حل مشکلات و آموزش عملی (بدون نیاز به خرید)</h2>
+  <p>هدف لوکانِت این است که بتوانید مشکل اتصال V2Ray خود را به‌سادگی حل کنید. راهنماهای فنی زیر بر اساس تست‌های میدانی واقعی نوشته شده‌اند:</p>
+  <ul>
+    <li><a href="/guides/v2ray-no-internet">چرا V2Ray متصل نشان می‌دهد ولی اینترنت باز نمی‌شود؟ (۷ دلیل و راه‌حل)</a></li>
+    <li><a href="/guides/v2rayng-setup">آموزش قدم‌به‌قدم تنظیم v2rayNG در اندروید و رفع قطعی با Fragment</a></li>
+    <li><a href="/guides/vless-reality-vs-vmess">پروتکل VLESS Reality و xhttp چیست و چه فرقی با تانل ملی ایران دارد؟</a></li>
+    <li><a href="/guides/v2rayn-tun-mode">آموزش فعال‌سازی حالت TUN در v2rayN ویندوز برای عبور ترافیک بازی‌ها و ضدنشت</a></li>
+  </ul>
+</section>
+
+    <section class="prose"><h2>سوالات متداول و ابهامات رایج</h2><div class="faq-item"><div class="faq-q">تست رایگان روزنه نت و لوکانِت چه شرایطی دارد و چطور فعال می‌شود؟</div><div class="faq-a">تست رایگان شامل ۲ گیگابایت حجم با اعتبار ۴۸ ساعت روی سرورهای تانل و مستقیم است و هر کاربر یک بار می‌تواند از طریق ربات @RoozanehNetBot آن را به‌صورت آنی دریافت کند.</div></div><div class="faq-item"><div class="faq-q">نسبت بین «روزنه نت» (roozaneh.github.io) و «لوکانِت» (lookanet.app) چیست؟</div><div class="faq-a">برند اصلی سرویس «روزنه نت» است و پلتفرم «لوکانِت» (lookanet.app) جزئی از مجموعه روزنه نت محسوب می‌شود؛ هر دو به یک زیرساخت، یک ربات (@RoozanehNetBot) و یک تیم پشتیبانی (@RoozanehHelp) متصل هستند.</div></div><div class="faq-item"><div class="faq-q">چطور لینک اشتراک (Subscription) را وارد کنم و بهترین سرور را انتخاب کنم؟</div><div class="faq-a">لینک اشتراک دریافتی از ربات را کپی کرده، در بخش افزودن اشتراک برنامه (v2rayNG در اندروید، V2Box در آیفون یا v2rayN در ویندوز/مک/لینوکس) وارد و به‌روزرسانی کنید؛ سپس یک بار تست پینگ بگیرید و به سروری با کمترین عدد پینگ (غیر از -1) متصل شوید.</div></div><div class="faq-item"><div class="faq-q">چرا همه کاربران یک لیست حدود ۱۰تایی کانفیگ دریافت می‌کنند؟ آیا برای هر اپراتور تنظیم خاصی لازم است؟</div><div class="faq-a">خیر؛ هر اشتراک حدود ۱۰ کانفیگ بهینه‌سازی‌شده (VLESS Reality، VLESS xhttp مستقیم و CDN و تانل ملی TCP TLS) دارد که روی تمام اپراتورهای موبایل و ثابت ایران کار می‌کنند و نیازی به تنظیمات دستی پیچیده نیست.</div></div><div class="faq-item"><div class="faq-q">ترافیک سرورهای تانل ملی چطور محاسبه می‌شود؟ آیا واقعاً نیم‌بهاست؟</div><div class="faq-a">بله؛ ترافیک سرورهای تانل ملی روزنه نت در سامانه لینک ایرانی به‌عنوان ترافیک داخلی ثبت شده و مصرف اینترنت شما روی آن‌ها نیم‌بها تا یک‌سوم محاسبه می‌شود.</div></div><div class="faq-item"><div class="faq-q">آیا آی‌پی سرویس‌ها ثابت و تمیز است و برای هوش مصنوعی و ترید مناسب است؟</div><div class="faq-a">بله؛ روی تمام پلن‌ها (انگلیس، هلند و تانل ملی) آی‌پی ثابت، تمیز، ضدنشت، ضدتبلیغات و ضد فیشینگ ارائه می‌شود و دسترسی پایدار به ChatGPT، Gemini، YouTube و صرافی‌ها دارد.</div></div><div class="faq-item"><div class="faq-q">چطور مطمئن شوم آی‌پی یا DNS سیستمم نشت ندارد؟</div><div class="faq-a">می‌توانید با تست رایگان ۲ گیگابایتی در سایت‌هایی مثل browserleaks.com یا ipleak.net اتصال خود را بررسی کنید. در ویندوز و مک، برای جلوگیری از نشت WebRTC و UDP/53 سیستم‌عامل، حتماً حالت TUN Mode را در v2rayN فعال کنید.</div></div><div class="faq-item"><div class="faq-q">آیا روی یک اشتراک می‌توان با چند گوشی و لپ‌تاپ هم‌زمان وصل شد؟</div><div class="faq-a">بله؛ سرویس روزنه نت و لوکانِت هیچ محدودیتی برای تعداد کاربر هم‌زمان ندارد و می‌توانید هم‌زمان روی موبایل، لپ‌تاپ و تبلت (در تمام سیستم‌عامل‌ها) از یک اشتراک استفاده کنید.</div></div><div class="faq-item"><div class="faq-q">اگر حجم اشتراک در پایان ماه تمام نشود، می‌سوزد؟</div><div class="faq-a">خیر؛ با قابلیت انتقال ۱۰۰٪ حجم باقیمانده (Data Rollover)، حجم مصرف‌نشده شما هنگام تمدید به دوره جدید منتقل می‌شود.</div></div><div class="faq-item"><div class="faq-q">روش پرداخت چگونه است و تحویل سرویس چقدر زمان می‌برد؟</div><div class="faq-a">در حال حاضر پرداخت از طریق کارت‌به‌کارت ریالی انجام می‌شود (پرداخت رمزارز/کریپتو به‌زودی اضافه می‌شود). تحویل اکانت تست آنی و خودکار است؛ تایید فیش پلن‌های پولی در شیفت ۱۳:۰۰ تا ۰۳:۰۰ بامداد بین ۵ تا ۶۰ دقیقه و در ساعات دیگر حدود ۳۰ دقیقه تا ۲–۳ ساعت انجام می‌شود.</div></div><div class="faq-item"><div class="faq-q">اگر سرویس روی اینترنت من وصل نشد، هزینه برگردانده می‌شود؟</div><div class="faq-a">بله؛ اگر در ۲۴ ساعت اول پس از خرید نتوانید متصل شوید، به @RoozanehHelp پیام می‌دهید تا تیم پشتیبانی یک نوبت بررسی و راهنمایی انجام دهد و اگر باز هم اتصال برقرار نشد، کل مبلغ بدون قید و شرط عودت داده می‌شود.</div></div><div class="faq-item"><div class="faq-q">ساعات پاسخ‌گویی پشتیبانی انسانی چطور است؟</div><div class="faq-a">پشتیبانی انسانی در @RoozanehHelp به‌صورت ۲۴/۷ (تمام روزهای هفته و تعطیلات، به‌ویژه تمام تایم شب به وقت ایران) فعال است.</div></div></section>
+
+    <section class="support-banner" aria-label="پشتیبانی انسانی ۲۴/۷">
+      <h2>آیا نیاز به پشتیبانی انسانی دارید؟ <span style="font-weight:500;font-size:0.88rem;color:var(--muted);">(پاسخ‌گویی ۲۴/۷، به‌ویژه در تمام تایم شب ایران)</span></h2>
+      <p>موضوع خود را انتخاب کنید تا مستقیم با پیام آماده وارد گفت‌وگو با <code>@RoozanehHelp</code> شوید:</p>
+      <div class="support-topics">
+        <a href="https://t.me/RoozanehHelp?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%AF%D8%B1%20%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%20%DB%8C%D8%A7%20%DA%AF%D8%B1%D9%81%D8%AA%D9%86%20%D9%BE%DB%8C%D9%86%DA%AF%20%D9%85%D8%B4%DA%A9%D9%84%20%D8%AF%D8%A7%D8%B1%D9%85." target="_blank" rel="noopener" data-clarity-event="support_ping_issue">💬 مشکل در اتصال یا گرفتن پینگ</a>
+        <a href="https://t.me/RoozanehHelp?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A7%D8%B6%D8%A7%D9%81%D9%87%20%DA%A9%D8%B1%D8%AF%D9%86%20%D9%84%DB%8C%D9%86%DA%A9%20%D8%B3%D8%A7%D8%A8%20%D9%88%20%D9%86%D8%B5%D8%A8%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%20%D9%86%DB%8C%D8%A7%D8%B2%20%D8%A8%D9%87%20%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%DB%8C%20%D8%AF%D8%A7%D8%B1%D9%85." target="_blank" rel="noopener" data-clarity-event="support_sub_setup">📲 راهنمای اضافه کردن لینک ساب و نصب برنامه</a>
+        <a href="https://t.me/RoozanehHelp?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%BE%DB%8C%DA%AF%DB%8C%D8%B1%DB%8C%20%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%20%D9%88%20%D8%AA%D8%A7%DB%8C%DB%8C%D8%AF%20%D9%81%DB%8C%D8%B4%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener" data-clarity-event="support_payment_verify">🧾 پیگیری تایید فیش پرداخت یا تمدید</a>
+        <a href="https://t.me/RoozanehHelp?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%DB%8C%D8%A7%20%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C%20%D8%B6%D9%85%D8%A7%D9%86%D8%AA%20%DB%B2%DB%B4%20%D8%B3%D8%A7%D8%B9%D8%AA%D9%87%20%D8%AF%D8%A7%D8%B1%D9%85." target="_blank" rel="noopener" data-clarity-event="support_refund_prebuy">🛡️ مشاوره پیش از خرید و درخواست عودت وجه (ضمانت ۲۴ ساعته)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="ftr-grid">
+        <div>
+          <h4>لوکانِت و مجموعه روزنه نت</h4>
+          <p><strong>لوکانِت (<bdi>LooKaNet</bdi>) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت</strong>؛ با سرورهای اختصاصی <strong>هلند (آمستردام)</strong>، <strong>انگلیس (لندن)</strong> و <strong>تانل ملی نیم‌بها</strong> برای تمام اپراتورهای ایران.</p>
+        </div>
+        <div>
+          <h4>لایه تجاری و راهکارها</h4>
+          <ul>
+            <li><a href="/">صفحه اصلی و تعرفه پلن‌ها</a></li>
+            <li><a href="/ip-sabet">آی‌پی ثابت هلند و انگلیس (ترید و AI)</a></li>
+            <li><a href="/iphone-vpn">راهنمای اتصال در آیفون (iOS)</a></li>
+            <li><a href="/mobile-operators">تنظیمات همراه اول، ایرانسل و تمام اپراتورها</a></li>
+            <li><a href="/gaming-pc">راهنمای ویندوز ۱۰/۱۱ و گیمینگ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>لایه آموزشی و عیب‌یابی</h4>
+          <ul>
+            <li><a href="/guides/v2ray-no-internet">چرا V2Ray وصل می‌شود ولی نت ندارد؟</a></li>
+            <li><a href="/guides/vless-reality-vs-vmess">مقایسه VLESS Reality، xhttp و تانل ملی</a></li>
+            <li><a href="/guides/v2rayng-setup">آموزش کامل v2rayNG و Fragment</a></li>
+            <li><a href="/guides/v2rayn-tun-mode">آموزش حالت TUN در v2rayN ویندوز</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>شفافیت و اعتماد (E-E-A-T)</h4>
+          <ul>
+            <li><a href="/about">درباره لوکانِت و روزنه نت</a></li>
+            <li><a href="/quality-check">نحوه تست پینگ و سلامت IP قبل از خرید</a></li>
+            <li><a href="/terms">شرایط استفاده، Rollover و عودت ۲۴ ساعته</a></li>
+            <li><a href="/privacy">سیاست حریم خصوصی و No-Logs</a></li>
+            <li><a href="https://roozaneh.github.io/v2ray-clients-download/" target="_blank" rel="noopener">مخزن دانلود مستقیم کلاینت‌ها در گیت‌هاب</a></li>
+          </ul>
+        </div>
+      </div>
+      <div style="text-align:center; border-top:1px solid var(--border); padding-top:16px;">
+        © ۲۰۲۶ لوکانِت (<bdi>LooKaNet</bdi>) — پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت — پشتیبانی ۲۴/۷: <a href="https://t.me/RoozanehHelp" target="_blank" rel="noopener">@RoozanehHelp</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      document.addEventListener("click", function (e) {
+        var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+        if (!a) return;
+        var href = a.getAttribute("href") || "";
+        var utm = new URLSearchParams(window.location.search).get("utm_source") || "none";
+        var hasUmami = typeof window.umami !== "undefined" && typeof window.umami.track === "function";
+        var hasClarity = typeof window.clarity === "function";
+
+        if (href.indexOf("t.me/RoozanehNetBot") !== -1) {
+          var startTag = "direct";
+          try { startTag = new URL(href, window.location.origin).searchParams.get("start") || "direct"; } catch (_) {}
+          if (hasUmami) {
+            window.umami.track("bot_cta_click", {
+              section: window.location.pathname,
+              tag: startTag,
+              utm_source: utm,
+              referrer: document.referrer || "direct"
+            });
+          }
+          if (hasClarity) { window.clarity("event", "bot_cta_click"); }
+        } else if (href.indexOf("github.com/") !== -1 && (href.indexOf("/releases") !== -1 || href.indexOf(".apk") !== -1 || href.indexOf(".zip") !== -1 || href.indexOf(".exe") !== -1)) {
+          if (hasUmami) {
+            window.umami.track("client_download_click", {
+              section: window.location.pathname,
+              target: href.slice(0, 120),
+              utm_source: utm
+            });
+          }
+          if (hasClarity) { window.clarity("event", "client_download_click"); }
+        } else if (href.indexOf("t.me/RoozanehHelp") !== -1) {
+          var ev = a.getAttribute("data-clarity-event") || "support_click";
+          if (hasClarity) { window.clarity("event", ev); }
+          if (hasUmami) { window.umami.track("support_click", { section: window.location.pathname, topic: ev }); }
+        }
+      });
+      document.addEventListener("toggle", function (e) {
+        if (e.target && e.target.tagName === "DETAILS" && typeof window.clarity === "function") {
+          window.clarity("event", "accordion_toggle");
+        }
+      }, true);
+    })();
+  </script>
+</body>
+</html>
